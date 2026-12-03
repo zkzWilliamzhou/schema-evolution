@@ -1,6 +1,6 @@
 # schema-evolution
 
-> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/schema-evolution` is released.
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Source version is 0.1.0. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/schema-evolution` is released.
 
 **Zero-downtime JSON Schema migration engine for JavaScript** — evolve schemas with automated data transformation.
 
