@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/schema-evolution",
+  "name": "@zkz-william/schema-evolution",
   "version": "0.1.0",
   "description": "Zero-downtime JSON Schema migration engine with automated data transformation",
   "main": "src/index.js",
